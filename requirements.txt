@@ -1,0 +1,7 @@
+lerobot[dataset,training]==0.7.1
+mujoco==4.2.0
+matplotlib
+stable-baselines3==2.9.2
+onnx
+onnxscript
+onnxruntime

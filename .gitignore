@@ -1,0 +1,10 @@
+env/
+__pycache__/
+*.pt
+*.onnx
+data/*
+!data/.gitkeep
+runs/
+*.png
+*.gif
+!so101/so101.png
